@@ -19,6 +19,7 @@ class GateOutsTable
     public static function configure(Table $table): Table
     {
         return $table
+            ->defaultSort('time_in', 'desc')
             ->columns([
                 TextColumn::make('reference_no')
                     ->label('Reference No')
@@ -30,6 +31,10 @@ class GateOutsTable
                     ->sortable(),
                 TextColumn::make('driver.name')
                     ->label('Driver')
+                    ->searchable()
+                    ->sortable(),
+                TextColumn::make('driver.national_id')
+                    ->label('ID')
                     ->searchable()
                     ->sortable(),
                 TextColumn::make('time_in')

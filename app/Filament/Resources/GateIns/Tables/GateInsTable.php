@@ -17,6 +17,7 @@ class GateInsTable
     public static function configure(Table $table): Table
     {
         return $table
+            ->defaultSort('time_in', 'desc')
             ->columns([
                 TextColumn::make('reference_no')
                     ->label('Reference No')
@@ -30,6 +31,10 @@ class GateInsTable
                     ->label('Driver')
                     ->searchable()
                     ->sortable(),
+                TextColumn::make('driver.national_id')
+                    ->label('ID')
+                    ->searchable()
+                    ->sortable(),
                 TextColumn::make('time_in')
                     ->dateTime('d M Y H:i')
                     ->sortable(),
@@ -39,14 +44,6 @@ class GateInsTable
                 TextColumn::make('remarks')
                     ->searchable()
                     ->sortable(),
-                TextColumn::make('status')
-                    ->label('Status')
-                    ->badge()
-                    ->color(fn (GateTransactionStatus $state): string => match ($state) {
-                        GateTransactionStatus::Processing => 'info',
-                        GateTransactionStatus::Completed => 'success',
-                        default => 'gray',
-                    }),
                 TextColumn::make('created_at')
                     ->dateTime()
                     ->sortable()
