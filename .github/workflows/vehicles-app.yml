@@ -10,7 +10,7 @@ permissions:
   contents: read
 
 env:
-  AZURE_WEBAPP_NAME: vehicles
+  AZURE_WEBAPP_NAME: vehicles-app
   PHP_VERSION: '8.4'
 
 jobs:
