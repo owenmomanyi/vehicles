@@ -18,7 +18,7 @@ class ListGateIns extends ListRecords
         return [
             CreateAction::make()
                 ->label('New Gate In')
-                ->icon('heroicon-o-arrow-right-start-on-rectangle')
+                ->icon('heroicon-o-arrow-right-end-on-rectangle')
                 ->mutateDataUsing(function (array $data): array {
                     $lastId = GateTransaction::max('id') ?? 0;
 

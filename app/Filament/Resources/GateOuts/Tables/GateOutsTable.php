@@ -54,7 +54,7 @@ class GateOutsTable
             ->recordActions([
                 Action::make('gateOut')
                     ->label('Gate Out')
-                    ->icon('heroicon-o-arrow-right-end-on-rectangle')
+                    ->icon('heroicon-o-arrow-right-start-on-rectangle')
                     ->color('success')
                     ->requiresConfirmation()
                     ->modalHeading('Confirm Gate Out')
