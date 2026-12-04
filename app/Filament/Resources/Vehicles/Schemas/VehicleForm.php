@@ -19,8 +19,8 @@ class VehicleForm
                     ->label('Vehicle Description')
                     ->required(),
                 Select::make('status')
-                    ->options(['Active' => 'Active', 'Inactive' => 'Inactive'])
-                    ->default('Active')
+                    ->options([1 => 'Active', 0 => 'Inactive'])
+                    ->default(1)
                     ->required(),
             ]);
     }
