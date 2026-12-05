@@ -17,7 +17,7 @@ class StatsOverview extends StatsOverviewWidget
                 ->description('Total number of gate transactions')
                 ->color('primary')
                 ->descriptionIcon('heroicon-o-truck'),
-            Stat::make('Vehicles in Terminal', GateTransaction::where('status', 'processing')->count())
+            Stat::make('Vehicles inside Terminal', GateTransaction::where('status', 'processing')->count())
                 ->description('Vehicles awaiting gate out')
                 ->color('warning')
                 ->descriptionIcon('heroicon-o-truck'),
