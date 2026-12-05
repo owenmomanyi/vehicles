@@ -12,6 +12,7 @@ use Filament\Actions\RestoreBulkAction;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\TrashedFilter;
 use Filament\Tables\Table;
+use STS\FilamentImpersonate\Actions\Impersonate;
 
 class UsersTable
 {
@@ -44,6 +45,7 @@ class UsersTable
                 TrashedFilter::make(),
             ])
             ->recordActions([
+                Impersonate::make(),
                 EditAction::make(),
                 RestoreAction::make(),
                 ForceDeleteAction::make(),
