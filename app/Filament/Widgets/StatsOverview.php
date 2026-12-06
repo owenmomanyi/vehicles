@@ -26,7 +26,7 @@ class StatsOverview extends StatsOverviewWidget
                 ->color('info')
                 ->descriptionIcon('heroicon-o-user'),
             Stat::make('Active Vehicles', Vehicle::where('status', '1')->count())
-                ->description('Total number of active vehicles in the system')
+                ->description('Registered and active vehicles in the system')
                 ->color('success')
                 ->descriptionIcon('heroicon-o-truck')
 
